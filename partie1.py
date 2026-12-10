@@ -1,4 +1,4 @@
-#Partie 1 Introduction
+# Partie 1 Introduction
 def lettre(i :int) -> str :
     """
     Prend en argument un entier et renvoie le
